@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "datetime-mcp-server": {
+      "command": "node",
+      "args": ["c:/Users/intit/OneDrive/Documents/antigravityProj/datetime-mcp-server/index.js"],
+      "env": {}
+    }
+  }
+}
